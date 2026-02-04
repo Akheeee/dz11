@@ -17,7 +17,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         window = UIWindow(windowScene: windowScene)
         window?.windowScene = windowScene
         
-        let vc = ProViewController()
+        let vc = LongViewController()
         let navVC = UINavigationController(rootViewController: vc)
         
         window?.makeKeyAndVisible()
